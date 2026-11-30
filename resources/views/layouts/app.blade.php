@@ -17,7 +17,7 @@
         </section>
 
         <footer class="site-footer">
-            <p>{{ config('pengumuman.organisasi') }} &mdash; {{ config('pengumuman.institusi') }}</p>
+            <p>{{ config('pengumuman.semboyan') }}</p>
         </footer>
     </main>
 </body>

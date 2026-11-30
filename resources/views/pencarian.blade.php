@@ -11,7 +11,10 @@
                 height="96"
             >
         </div>
-        <p class="brand-eyebrow">{{ config('pengumuman.organisasi') }} &bull; {{ config('pengumuman.institusi') }}</p>
+        <p class="brand-eyebrow">
+            <span>{{ config('pengumuman.organisasi') }}</span><br>
+            <span>{{ strtoupper(config('pengumuman.institusi')) }}</span>
+        </p>
         <h1 id="judul-pengumuman" class="page-title">{{ config('pengumuman.judul') }}</h1>
         <p class="page-instruction">
             Masukkan Nomor Pokok Mahasiswa (NPM) Anda pada kolom di bawah ini untuk melihat status kelolosan seleksi.

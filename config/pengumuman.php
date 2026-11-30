@@ -5,6 +5,7 @@ return [
     'subjudul' => 'Pendidikan dan Latihan Dasar XXVII — UKM MAPAKTI UPS Tegal',
     'organisasi' => 'UKM MAPAKTI',
     'institusi' => 'Universitas Pancasakti Tegal',
+    'semboyan' => 'DISIPLIN - TANGGUH - SOLID',
 
     'npm_max_length' => 30,
     'session_ttl_minutes' => 10,
