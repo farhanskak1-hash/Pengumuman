@@ -15,7 +15,10 @@
             <span>{{ config('pengumuman.organisasi') }}</span><br>
             <span>{{ strtoupper(config('pengumuman.institusi')) }}</span>
         </p>
-        <h1 id="judul-pengumuman" class="page-title">{{ config('pengumuman.judul') }}</h1>
+        <h1 id="judul-pengumuman" class="page-title">
+            Hasil Seleksi<br>
+            DIKLATSAR Ke-XXVII UKM MAPAKTI
+        </h1>
     </header>
 
     <div
